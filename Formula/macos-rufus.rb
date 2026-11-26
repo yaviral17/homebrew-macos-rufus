@@ -1,8 +1,8 @@
 class MacosRufus < Formula
   desc "Rufus for macOS — create bootable Windows and Linux USB drives"
   homepage "https://github.com/yaviral17/macos-rufus"
-  url "https://github.com/yaviral17/macos-rufus/archive/refs/tags/v1.3.0.tar.gz"
-  sha256 "2c95c0fb9c1934ff171684d58c19e8e3acb4352d75a87746b7b46b4bcfa5de33"
+  url "https://github.com/yaviral17/macos-rufus/archive/refs/tags/v1.3.1.tar.gz"
+  sha256 "affd95b3b085452b482132517f894e0869e5b8e7be6eda878bf2955398d7ea88"
   license "MIT"
 
   depends_on "python@3.12"
@@ -22,6 +22,6 @@ class MacosRufus < Formula
 
   test do
     assert_path_exists bin/"macos-rufus"
-    assert_match "1.3.0", shell_output("#{bin}/macos-rufus --version")
+    assert_match "1.3.1", shell_output("#{bin}/macos-rufus --version")
   end
 end
